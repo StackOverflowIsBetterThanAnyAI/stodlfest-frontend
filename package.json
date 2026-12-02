@@ -31,7 +31,7 @@
         "@types/react": "^19.2.18",
         "@types/react-dom": "^19.2.4",
         "@vitejs/plugin-react": "^6.3.0",
-        "cypress": "^15.21.1",
+        "cypress": "^15.21.2",
         "eslint": "^10.13.0",
         "eslint-plugin-react-hooks": "^7.1.1",
         "eslint-plugin-react-refresh": "^0.5.8",
@@ -47,6 +47,6 @@
         "minimatch": "^11.0.10"
     },
     "allowScripts": {
-        "cypress@15.21.1": true
+        "cypress@15.21.2": true
     }
 }
