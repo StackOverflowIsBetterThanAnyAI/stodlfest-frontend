@@ -30,7 +30,7 @@
         "@types/node": "^24.19.4",
         "@types/react": "^19.3.3",
         "@types/react-dom": "^19.2.4",
-        "@vitejs/plugin-react": "^6.3.0",
+        "@vitejs/plugin-react": "^6.3.1",
         "cypress": "^15.21.2",
         "eslint": "^10.13.0",
         "eslint-plugin-react-hooks": "^7.1.1",
