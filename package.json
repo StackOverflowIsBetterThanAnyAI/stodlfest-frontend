@@ -44,7 +44,7 @@
     "prettier": "prettier-es5",
     "overrides": {
         "katex": "$katex",
-        "minimatch": "^11.0.10"
+        "minimatch": "^11.0.31"
     },
     "allowScripts": {
         "cypress@15.21.2": true
